@@ -14,6 +14,7 @@
 import { existsSync, lstatSync, readdirSync, readFileSync, realpathSync, renameSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
+import { homedir } from "node:os";
 
 export const root = join(import.meta.dir, "..");
 const statePath = join(root, ".engine-mode");
@@ -96,7 +97,7 @@ export function engineCommit(enginePath: string): string {
 }
 
 export function resolveEngine(explicit?: string): string {
-  const candidates = [explicit, process.env.JGENGINE_DIR, join(root, "..", "jgengine"), "C:/Users/you/Projects/jgengine"];
+  const candidates = [explicit, process.env.JGENGINE_DIR, join(root, "..", "jgengine"), join(homedir(), "Projects", "jgengine")];
   const commonDir = git(root, ["rev-parse", "--path-format=absolute", "--git-common-dir"]);
   if (commonDir !== "") candidates.push(join(commonDir, "..", "..", "jgengine"));
   for (const candidate of candidates) {

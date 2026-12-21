@@ -1,7 +1,7 @@
 {
   "v": 1,
   "capturedAt": "2026-10-25T08:09:58.864Z",
-  "command": "bun run drive the-sunken-crown --game-dir C:\\Users\\you\\Projects\\jgengine-games\\.claude\\worktrees\\new-game-v2\\the-sunken-crown --flow the-sunken-crown-loop --width 1280 --height 720",
+  "command": "bun run drive the-sunken-crown --game-dir C:\\Users\\user\\Projects\\jgengine-games\\.claude\\worktrees\\new-game-v2\\the-sunken-crown --flow the-sunken-crown-loop --width 1280 --height 720",
   "sha": "6cc05cdbe2720c1c2a1723931b4c992da67e10c7581cacb6e2a4fa1703fcd07d",
   "width": 1280,
   "height": 720,
@@ -10,7 +10,7 @@
     "version": "0.39.0",
     "commit": "f2bb70cc",
     "dirty": false,
-    "path": "C:\\Users\\you\\Projects\\jgengine\\.claude\\worktrees\\new-game-v2\\",
+    "path": "C:\\Users\\user\\Projects\\jgengine\\.claude\\worktrees\\new-game-v2\\",
     "pin": "0.39.0",
     "verdict": "match",
     "mismatchAllowed": false

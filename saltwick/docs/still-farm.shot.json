@@ -1,7 +1,7 @@
 {
   "v": 1,
   "capturedAt": "2026-10-25T09:10:12.104Z",
-  "command": "bun run drive saltwick --game-dir C:/Users/you/Projects/jgengine-games/.claude/worktrees/new-game-v2/saltwick --steps C:/Users/you/AppData/Local/Temp/claude/C--Users-you-AppData-Local-Claude-Data-claude-pzs8sxrjxfjjc-scratch-workspaces-966af288-703e-4a52-8fde-c1dc16777309-d1af33ac-dac9-452c-8f26-56bfbc27c4cb-scratch-2026-10-24-0fa556/949503c4-6e70-4550-bf5a-aed6e2577f1f/scratchpad/new-game-v2/farm-stills.json",
+  "command": "bun run drive saltwick --game-dir C:/Users/user/Projects/jgengine-games/.claude/worktrees/new-game-v2/saltwick --steps C:/Users/user/AppData/Local/Temp/claude/C--Users-user-AppData-Local-Claude-Data-claude-pzs8sxrjxfjjc-scratch-workspaces-966af288-703e-4a52-8fde-c1dc16777309-d1af33ac-dac9-452c-8f26-56bfbc27c4cb-scratch-2026-10-24-0fa556/949503c4-6e70-4550-bf5a-aed6e2577f1f/scratchpad/new-game-v2/farm-stills.json",
   "sha": "15bc14e0355db22bdb3ba61d819e652e8e65120c3867ecddebdd44ddc38024d5",
   "width": 1600,
   "height": 900,
@@ -10,7 +10,7 @@
     "version": "0.39.0",
     "commit": "f2bb70cc",
     "dirty": false,
-    "path": "C:\\Users\\you\\Projects\\jgengine\\.claude\\worktrees\\new-game-v2\\",
+    "path": "C:\\Users\\user\\Projects\\jgengine\\.claude\\worktrees\\new-game-v2\\",
     "pin": "0.39.0",
     "verdict": "match",
     "mismatchAllowed": false

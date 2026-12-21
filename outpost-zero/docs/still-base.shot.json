@@ -1,7 +1,7 @@
 {
   "v": 1,
   "capturedAt": "2026-10-25T07:54:43.747Z",
-  "command": "bun run drive outpost-zero --game-dir C:\\Users\\you\\Projects\\jgengine-games\\.claude\\worktrees\\new-game-v2\\outpost-zero --flow outpost-zero-debug",
+  "command": "bun run drive outpost-zero --game-dir C:\\Users\\user\\Projects\\jgengine-games\\.claude\\worktrees\\new-game-v2\\outpost-zero --flow outpost-zero-debug",
   "sha": "110ea22d0968ce19d13aec7729b92bbfa1c0d4550cec9a1df8f9474cd9820f53",
   "width": 1600,
   "height": 900,
@@ -10,7 +10,7 @@
     "version": "0.39.0",
     "commit": "f2bb70cc",
     "dirty": false,
-    "path": "C:\\Users\\you\\Projects\\jgengine\\.claude\\worktrees\\new-game-v2\\",
+    "path": "C:\\Users\\user\\Projects\\jgengine\\.claude\\worktrees\\new-game-v2\\",
     "pin": "0.39.0",
     "verdict": "match",
     "mismatchAllowed": false

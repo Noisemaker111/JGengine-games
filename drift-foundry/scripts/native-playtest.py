@@ -11,7 +11,7 @@ import threading
 import time
 from pathlib import Path
 
-sys.path.insert(0, "C:/Users/you/Projects/errand")
+sys.path.insert(0, str(Path.home() / "Projects" / "errand"))
 from errand.chrome_link import ChromeLink
 
 EVIDENCE = Path(sys.argv[1])
